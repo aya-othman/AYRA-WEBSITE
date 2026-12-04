@@ -3875,8 +3875,10 @@ nav a.login-link {
         background-color: #800020;
         color: #D4AF62;
     }
-
-    header nav .login-link {
-        font-weight: bold;
-    }
+header nav .login-link {
+    font-weight: bold;
+    align-self: center;
+    margin-top: 0;
+}
+   
 }
