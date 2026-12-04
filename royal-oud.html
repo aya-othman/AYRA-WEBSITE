@@ -1,0 +1,109 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Oud | AYRA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">AYRA</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html">Perfumes</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </nav>
+        <div class="cart">
+             cart ( <span
+             id="cart-count">0</span> )
+             </div>
+
+        <button>Login</button>
+    </header>
+
+    <main class="product-details">
+
+        <img src="assets/images/royal-oud.jpeg" alt="Royal Oud">
+
+        <div class="details-text">
+            <h1>Royal Oud</h1>
+
+            <p>A rich and elegant fragrance for special moments.</p>
+            <div class="perfume-info">
+
+            <p><strong>Fragrance Family:</strong> Woody</p>
+            <p><strong>Scent:</strong> Warm and Elegant</p>
+            <p><strong>Longevity:</strong> Long Lasting</p>
+            <p><strong>Projection:</strong> Strong</p>
+            <p><strong>Available Sizes:</strong> 30ml - 50ml - 100ml</p>
+
+</div>
+           <div class="composition">
+
+    <h3>Perfume Composition</h3>
+
+    <div class="ingredient">
+        <div class="ingredient-label">
+            <span>Oud</span>
+            <span>30%</span>
+        </div>
+        <div class="bar">
+            <div class="bar-fill oud"></div>
+        </div>
+    </div>
+
+    <div class="ingredient">
+        <div class="ingredient-label">
+            <span>Vanilla</span>
+            <span>20%</span>
+        </div>
+        <div class="bar">
+            <div class="bar-fill vanilla"></div>
+        </div>
+    </div>
+
+    <div class="ingredient">
+        <div class="ingredient-label">
+            <span>Rose</span>
+            <span>15%</span>
+        </div>
+        <div class="bar">
+            <div class="bar-fill rose"></div>
+        </div>
+    </div>
+
+    <div class="ingredient">
+        <div class="ingredient-label">
+            <span>Musk</span>
+            <span>10%</span>
+        </div>
+        <div class="bar">
+            <div class="bar-fill musk"></div>
+        </div>
+    </div>
+
+    </div>
+    <div class="size-selection">
+
+    <h3>Choose Your Size</h3>
+
+    <select id="perfume-size">
+        <option value="277" data-price="35">30 ml</option>
+        <option value="278" data-price="55" selected>50 ml</option>
+        <option value="279" data-price="90">100 ml</option>
+    </select>
+
+    <h2 id="perfume-price">$55.00</h2>
+
+    <button id="add-to-cart">Add to Cart </button>
+
+</div>
+    </main>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AYRA | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">AYRA</div>
+        <h2>System Administrator</h2>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <h1>Admin Dashboard</h1>
+
+        <p>Welcome to AYRA System Administration</p>
+
+        <!-- Admin Sections -->
+        <section id="admin-dashboard">
+
+            <!-- Product Management -->
+            <div class="admin-card" id="admin-products">
+
+                <h3>Product Management</h3>
+
+                <p>Supervise product management operations.</p>
+
+                <button type="button" id="toggle-products-btn">
+                    View Products
+                </button>
+
+                <div id="admin-products-list"></div>
+
+            </div>
+
+            <!-- User Accounts Management -->
+            <div class="admin-card" id="admin-users">
+
+                <h3>User Accounts Management</h3>
+
+                <p>Manage user accounts and related information.</p>
+
+                <button type="button" id="toggle-users-btn">
+                    View User Accounts
+                </button>
+
+                <div id="admin-users-list"></div>
+
+            </div>
+
+            <!-- Login and Logout Management -->
+            <div class="admin-card" id="admin-authentication">
+
+                <h3>Login & Logout Management</h3>
+
+                <p>Supervise login and logout operations.</p>
+
+                <button type="button" id="toggle-auth-btn">
+                    View Login & Logout
+                </button>
+
+                <div id="admin-auth-list"></div>
+
+            </div>
+
+            <!-- Data Management -->
+            <div class="admin-card" id="admin-data">
+
+                <h3>Data Management & Storage</h3>
+
+                <p>Supervise data storage, organization and integrity.</p>
+
+                <button type="button" id="toggle-data-btn">
+                    View Data Management
+                </button>
+
+                <div id="admin-data-list"></div>
+
+            </div>
+
+            <!-- General System Supervision -->
+            <div class="admin-card" id="admin-supervision">
+
+                <h3>General System Supervision</h3>
+
+                <p>Monitor system operations and overall functionality.</p>
+
+                <button type="button" id="toggle-supervision-btn">
+                    View System Supervision
+                </button>
+
+                <div id="admin-supervision-list"></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/perfume-data.js"></script>
+    <script src="js/admin-dashboard.js"></script>
+
+</body>
+</html>

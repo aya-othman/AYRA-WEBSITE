@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perfume Expert | AYRA</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <header id="expert-header">
+        <h1>AYRA</h1>
+        <p>Perfume Expert Dashboard</p>
+        <span>لوحة خبير العطور</span>
+    </header>
+
+    <main id="expert-dashboard">
+
+        <!-- Dashboard Welcome -->
+        <section id="expert-welcome">
+            <h2>Welcome, Perfume Expert</h2>
+            <p>Manage and review customer perfume modification requests.</p>
+            <p>مرحباً بك في لوحة خبير العطور في AYRA</p>
+        </section>
+
+        <!-- Requests Overview -->
+        <section id="expert-statistics">
+
+            <div class="expert-stat-card">
+                <h3>Pending Requests</h3>
+                <p>طلبات قيد المراجعة</p>
+                <span id="pending-count">10</span>
+            </div>
+
+            <div class="expert-stat-card">
+                <h3>Reviewed Requests</h3>
+                <p>طلبات تمت مراجعتها</p>
+                <span id="reviewed-count">0</span>
+            </div>
+
+        </section>
+
+        <!-- Customer Requests -->
+        <section id="expert-requests">
+
+            <h2>Customer Modification Requests</h2>
+            <h3>طلبات تعديل تركيبات العطور</h3>
+
+            <div id="expert-requests-list">
+
+                <!-- Sample Modification Request -->
+
+                <div class="expert-request-card">
+
+                    <div class="request-header">
+                        <h3>Modification Request #001</h3>
+                        <span class="request-status">Pending</span>
+                    </div>
+
+                    <div class="request-details">
+
+                        <p>
+                            <strong>Customer Name:</strong>
+                            <span class="customer-name"></span>
+                        </p>
+
+                        <p>
+                            <strong>Perfume Name:</strong>
+                            <span class="perfume-name"></span>
+                        </p>
+
+                        <p>
+                            <strong>Current Composition:</strong>
+                            <span class="current-composition"></span>
+                        </p>
+
+                        <p>
+                            <strong>Requested Modification:</strong>
+                            <span class="requested-modification"></span>
+                        </p>
+
+                        <p>
+                            <strong>Customer Notes:</strong>
+                            <span class="customer-notes"></span>
+                        </p>
+
+                    </div>
+                    <div class="request-actions">
+
+                        <button type="button" class="review-request-btn">
+                            Review
+                        </button>
+
+                        <button type="button" class="approve-request-btn">
+                            Approve
+                        </button>
+
+                        <button type="button" class="reject-request-btn">
+                            Reject
+                        </button>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+    <script src="js/perfume-expert.js"></script>
+</body>
+
+</html>

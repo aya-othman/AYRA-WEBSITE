@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AYRA - Perfumes</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">AYRA</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="perfumes.html">Perfumes</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="cart">
+            Cart (<span id="cart-count">0</span>)
+        </div>
+    </header>
+
+    <!-- Perfumes Section -->
+    <section class="perfumes-page">
+
+        <h1>Our Perfumes</h1>
+
+        <p>Discover our unique collection of fragrances.</p>
+        <!-- Search Bar -->
+        <div class="search-container">
+            <input type="text"
+                   id="search-input"
+                   placeholder="Search for a perfume...">
+        </div>
+        <!-- Filter Perfumes -->
+        <div class="filter-container">
+            <!-- Sort Perfumes -->
+            <div class="sort-container">
+
+                <label for="sort-price">Sort by Price:</label>
+
+                <select id="sort-price">
+                    <option value="default">Default Order</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                </select>
+
+            </div>
+            <label for="filter-type">Filter by Type:</label>
+
+            <select id="filter-type">
+                <option value="all">All Perfumes</option>
+                <option value="floral">Floral</option>
+                <option value="woody">Woody</option>
+                <option value="sweet">Sweet</option>
+                <option value="fresh">Fresh</option>
+                <option value="oriental">Oriental</option>
+            </select>
+
+        </div>
+        <div class="perfumes-container">
+
+            <!-- Perfume 1 -->
+            <div class="perfume-card" data-type="oriental">
+                <img src="assets/images/amber-dream.jpg" alt="Amber Dream">
+                <h3>Amber Dream</h3>
+                <p>A warm and elegant fragrance with rich amber notes.</p>
+                <span>$45</span>
+                <a href="product-details.html?perfume=amber-dream" class="details-btn">View Details</a>
+            </div>
+
+            <!-- Perfume 2 -->
+            <div class="perfume-card" data-type="floral">
+                <img src="assets/images/mystic-rose.jpg" alt="Mystic Rose">
+                <h3>Mystic Rose</h3>
+                <p>A soft floral fragrance with beautiful rose notes.</p>
+                <span>$40</span>
+                <a href="product-details.html?perfume=mystic-rose" class="details-btn">View Details</a>
+            </div>
+
+            <!-- Perfume 3 -->
+            <div class="perfume-card" data-type="oriental">
+                <img src="assets/images/velvet-night.jpg" alt="Velvet Night">
+                <h3>Velvet Night</h3>
+                <p>A mysterious and elegant fragrance for evening occasions.</p>
+                <span>$55</span>
+                <a href="product-details.html?perfume=velvet-night" class="details-btn">View Details</a>
+            </div>
+
+            <!-- Perfume 4 -->
+            <div class="perfume-card" data-type="floral">
+                <img src="assets/images/silk-blossom.jpg" alt="Silk Blossom">
+                <h3>Silk Blossom</h3>
+                <p>A delicate floral fragrance with a fresh and feminine touch.</p>
+                <span>$42</span>
+                <a href="product-details.html?perfume=silk-blossom" class="details-btn">View Details</a>
+            </div>
+
+            <!-- Perfume 5 -->
+            <div class="perfume-card" data-type="woody">
+                <img src="assets/images/amber-wood.jpg" alt="Amber Wood">
+                <h3>Amber Wood</h3>
+                <p>A rich woody fragrance with warm and deep notes.</p>
+                <span>$60</span>
+                <a href="product-details.html?perfume=amber-wood" class="details-btn">View Details</a>
+            </div>
+
+            <!-- Perfume 6 -->
+            <div class="perfume-card" data-type="fresh">
+                <img src="assets/images/white-musk.jpg" alt="White Musk">
+                <h3>White Musk</h3>
+                <p>A clean and soft fragrance with gentle musk notes.</p>
+                <span>$38</span>
+                <a href="product-details.html?perfume=white-musk" class="details-btn">View Details</a>
+            </div>
+
+            <!-- Perfume 7 -->
+            <div class="perfume-card" data-type="sweet">
+                <img src="assets/images/berry-touch.jpg" alt="Berry Touch">
+                <h3>Berry Touch</h3>
+                <p>A sweet and fruity fragrance with delicious berry notes.</p>
+                <span>$44</span>
+                <a href="product-details.html?perfume=berry-touch" class="details-btn">View Details</a>
+            </div>
+
+            <!-- Perfume 8 -->
+            <div class="perfume-card" data-type="woody">
+                <img src="assets/images/sandal-mystery.jpg" alt="Sandal Mystery">
+                <h3>Sandal Mystery</h3>
+                <p>A warm and mysterious fragrance with sandalwood notes.</p>
+                <span>$58</span>
+                <a href="product-details.html?perfume=sandal-mystery" class="details-btn">View Details</a>
+            </div>
+
+            <!-- Perfume 9 -->
+            <div class="perfume-card" data-type="fresh">
+                <img src="assets/images/fresh-breeze.jpg" alt="Fresh Breeze">
+                <h3>Fresh Breeze</h3>
+                <p>A refreshing fragrance that gives you a clean feeling.</p>
+                <span>$35</span>
+                <a href="product-details.html?perfume=fresh-breeze" class="details-btn">View Details</a>
+            </div>
+
+            <!-- Perfume 10 -->
+            <div class="perfume-card" data-type="oriental">
+                <img src="assets/images/velvet-amber.jpg" alt="Velvet Amber">
+                <h3>Velvet Amber</h3>
+                <p>An elegant fragrance with rich and warm amber notes.</p>
+                <span>$52</span>
+                <a href="product-details.html?perfume=velvet-amber" class="details-btn">View Details</a>
+            </div>
+
+        </div>
+
+        </div>
+    </section>
+    <script src="js/perfume-data.js"></script>
+    <script src="js/perfumes.js"></script>
+</body>
+
+</html>

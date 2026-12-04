@@ -1,0 +1,311 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Your Perfume | AYRA</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">AYRA</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="perfumes.html">Perfumes</a>
+            <a href="create-perfume.html">Create Your Perfume</a>
+            <a href="ai-assistant.html">AYRA AI</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="cart">
+            Cart (<span id="cart-count">0</span>)
+        </div>
+    </header>
+
+    <main>
+        <section class="create-perfume-section">
+
+            <div class="create-perfume-intro">
+
+                <h1>Your Scent, Your Identity</h1>
+
+                <h2>عطرك... هويتك</h2>
+
+                <p>
+                    Create a fragrance that reflects your personality,
+                    preferences, and unique style.
+                </p>
+
+                <p class="arabic-description">
+                    ابتكري عطراً يعكس شخصيتك وذوقك الخاص،
+                    واجعلي لكل لحظة بصمتها العطرية المميزة.
+                </p>
+
+                <a href="#perfume-builder" class="start-creating-btn">
+                    Start Creating | ابدئي التصميم
+                </a>
+
+            </div>
+
+            <!-- Fragrance Family Selection -->
+            <section class="fragrance-family-section" id="perfume-builder">
+
+                <h2>Choose Your Fragrance Family</h2>
+                <h3>اختاري العائلات العطرية المفضلة لديك</h3>
+
+                <p>
+                    Select one or more fragrance families
+                    to create your unique scent.
+                </p>
+
+                <p class="arabic-description">
+                    يمكنك اختيار أكثر من عائلة عطرية لتصميم عطرك الخاص.
+                </p>
+
+                <div class="fragrance-options">
+
+                    <label class="fragrance-option">
+                        <input type="checkbox" name="fragrance-family" value="Floral">
+                        <span>Floral | زهري 🌸</span>
+                    </label>
+
+                    <label class="fragrance-option">
+                        <input type="checkbox" name="fragrance-family" value="Woody">
+                        <span>Woody | خشبي 🌳</span>
+                    </label>
+
+                    <label class="fragrance-option">
+                        <input type="checkbox" name="fragrance-family" value="Oriental">
+                        <span>Oriental | شرقي ✨</span>
+                    </label>
+
+                    <label class="fragrance-option">
+                        <input type="checkbox" name="fragrance-family" value="Fresh">
+                        <span>Fresh | منعش 🍃</span>
+                    </label>
+
+                    <label class="fragrance-option">
+                        <input type="checkbox" name="fragrance-family" value="Sweet">
+                        <span>Sweet | حلو 🍯</span>
+                    </label>
+
+                </div>
+
+            </section>
+
+            <!-- Fragrance Notes Container -->
+            <div id="fragrance-notes-container">
+
+                <h2>Choose Your Favorite Notes</h2>
+                <h3>اختاري نفحاتك العطرية المفضلة</h3>
+
+                <p>
+                    Select your preferred notes from the families you chose.
+                </p>
+
+                <p class="arabic-description">
+                    ستظهر المكونات العطرية التابعة للعائلات التي اخترتها.
+                </p>
+
+                <div id="fragrance-notes-list"></div>
+
+            </div>
+            <!-- Fragrance Intensity -->
+            <div id="fragrance-intensity-container">
+
+                <h2>Choose Fragrance Intensity</h2>
+                <h3>اختاري قوة العطر</h3>
+
+                <p>Select how strong you want your perfume to be.</p>
+
+                <p class="arabic-description">
+                    اختاري درجة قوة العطر التي تفضلينها.
+                </p>
+
+                <div class="fragrance-intensity-options">
+
+                    <label>
+                        <input type="radio" name="fragrance-intensity" value="Light">
+                        Light | خفيف
+                    </label>
+
+                    <label>
+                        <input type="radio" name="fragrance-intensity" value="Moderate">
+                        Moderate | متوسط
+                    </label>
+
+                    <label>
+                        <input type="radio" name="fragrance-intensity" value="Strong">
+                        Strong | قوي
+                    </label>
+
+                    <label>
+                        <input type="radio" name="fragrance-intensity" value="Very Strong">
+                        Very Strong | قوي جداً
+                    </label>
+
+                </div>
+
+            </div>
+            <!-- Fragrance Longevity -->
+            <div id="fragrance-longevity-container">
+
+                <h2>Choose Fragrance Longevity</h2>
+                <h3>اختاري مدة ثبات العطر</h3>
+
+                <p>How long would you like your perfume to last?</p>
+
+                <p class="arabic-description">
+                    كم تفضلين أن تدوم رائحة عطرك؟
+                </p>
+
+                <div class="fragrance-longevity-options">
+
+                    <label>
+                        <input type="radio" name="fragrance-longevity" value="2-4 Hours">
+                        2–4 Hours
+                    </label>
+
+                    <label>
+                        <input type="radio" name="fragrance-longevity" value="4-6 Hours">
+                        4–6 Hours
+                    </label>
+
+                    <label>
+                        <input type="radio" name="fragrance-longevity" value="6-8 Hours">
+                        6–8 Hours
+                    </label>
+
+                    <label>
+                        <input type="radio" name="fragrance-longevity" value="8-12 Hours">
+                        8–12 Hours
+                    </label>
+
+                </div>
+                <!-- Create Perfume Button -->
+                <div id="create-perfume-button-container">
+                    <button type="button" id="create-perfume-btn">
+                        Create My Perfume
+                    </button>
+                </div>
+                <!-- Custom Perfume Result -->
+                <div id="custom-perfume-result">
+
+                    <h2>Your Custom Perfume</h2>
+                    <h3>عطرك الخاص من AYRA</h3>
+
+                    <div id="perfume-result-content">
+
+                        <h4 id="perfume-name"></h4>
+
+                        <p id="perfume-description"></p>
+
+                        <div id="perfume-ingredients"></div>
+
+                        <p id="perfume-intensity"></p>
+
+                        <p id="perfume-longevity"></p>
+
+                        <div id="perfume-size-options">
+
+                            <h4>Choose Your Perfume Size</h4>
+                            <p>اختاري حجم عبوتك المفضل</p>
+
+                            <div class="perfume-size-options">
+
+                                <label>
+                                    <input type="radio" name="perfume-size" value="30 ml" data-price="15">
+                                    30 ml
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="perfume-size" value="50 ml" data-price="22">
+                                    50 ml
+                                </label>
+
+                                <label>
+                                    <input type="radio" name="perfume-size" value="100 ml" data-price="35">
+                                    100 ml
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                        <p id="perfume-price"></p>
+                        <button type="button" id="add-original-blend-to-cart-btn" class="ayra-action-btn">
+    Add Original Blend to Cart
+</button>
+                        <!-- Request Expert Modification -->
+                        <div id="expert-modification">
+                            <h4>Need an Expert Modification?</h4>
+                            <p>اكتبي التعديلات التي ترغبين بها ليقوم خبير العطور بمراجعتها</p>
+
+                            <textarea id="expert-modification-notes"
+                                      placeholder="Describe the changes you want..."
+                                      rows="3">
+    </textarea>
+
+                            <button type="button" id="send-to-expert-btn" class="ayra-action-btn">
+                                Send Modification Request
+                            </button>
+                        </div>
+
+                       
+                        <p id="cart-message"></p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Expert Review Result -->
+        <section id="expert-review-result" style="display: none;">
+
+            <h2>Expert Review Result</h2>
+            <h3>نتيجة مراجعة خبير العطور</h3>
+
+            <p>
+                <strong>Perfume Name:</strong>
+                <span id="reviewed-perfume-name"></span>
+            </p>
+
+            <p>
+                <strong>Expert Notes:</strong>
+                <span id="reviewed-expert-notes"></span>
+            </p>
+
+            <p>
+                <strong>Updated Price:</strong>
+                <span id="reviewed-perfume-price"></span>
+            </p>
+            <p>
+                <strong>Select Size:</strong>
+                <select id="approved-blend-size">
+                    <option value="">Choose Size</option>
+                    <option value="30 ml">30 ml</option>
+                    <option value="50 ml">50 ml</option>
+                    <option value="100 ml">100 ml</option>
+                </select>
+            </p>
+            <p>
+                <strong>Status:</strong>
+                <span id="reviewed-perfume-status"></span>
+            </p>
+
+            <button type="button" id="approve-expert-blend-btn">
+                Approve Perfume
+            </button>
+            <button type="button" id="add-approved-blend-to-cart-btn" class="ayra-action-btn"
+                    style="display: none;">
+                Add to Cart
+            </button>
+        </section>
+    </main>
+    <script src="js/create-perfume.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AYRA AI Assistant</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">AYRA</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="perfumes.html">Perfumes</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="profile.html">My Profile</a>
+        </nav>
+    </header>
+    <!-- AI Assistant Section -->
+    <main class="ai-page">
+
+        <div class="ai-container">
+
+            <!-- Top Toolbar -->
+            <div class="ai-toolbar">
+
+                <div class="ai-brand">AYRA</div>
+
+                <h1>AYRA AI</h1>
+
+                <button type="button"
+                        id="restart-chat"
+                        class="restart-chat-btn">
+                    + New Chat
+                </button>
+
+            </div>
+
+            <!-- Introduction -->
+            <div class="ai-intro">
+
+                <h2>Your Personal Fragrance Expert</h2>
+
+                <p dir="rtl">
+                    اكتشفي عطرك الذي يشبه ذوقك وشخصيتك.
+                </p>
+
+                <p>
+                    Tell us what you love. Let AYRA find your scent.
+                </p>
+
+            </div>
+
+            <!-- Chat Messages -->
+            <div class="chat-box" id="chat-box">
+
+                <div class="ai-message">
+                    <p dir="rtl">
+                        أهلاً وسهلاً بكِ في AYRA 🌸
+                        أنا مساعدكِ الذكي وخبيركِ الخاص في عالم العطور.
+                        يسعدني مساعدتكِ في اكتشاف العطر الذي يناسب ذوقكِ وشخصيتكِ.
+                        أخبريني عن الروائح التي تحبينها، مثل الفانيليا أو الورد أو العطور الخشبية، وسأساعدكِ في العثور على عطركِ المثالي.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Chat Input -->
+            <div class="chat-input">
+
+                <input type="text"
+                       id="user-message"
+                       placeholder="اكتبي لنا ما هي الروائح التي تحبينها..."
+                       dir="rtl">
+
+                <button type="button" id="send-message">
+                    إرسال
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+    <script src="js/ai-assistant.js"></script>
+</body>
+
+</html>

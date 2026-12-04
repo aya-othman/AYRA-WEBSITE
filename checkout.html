@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | AYRA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">AYRA</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html">Perfumes</a>
+            <a href="cart.html">My Cart</a>
+        </nav>
+    </header>
+
+    <main class="cart-page">
+        <h1>Complete Your Order</h1>
+        <p>Welcome to AYRA Checkout</p>
+    </main>
+    <form id="checkout-form">
+
+        <label>Full Name</label>
+        <input type="text" name="fullName" placeholder="Enter your full name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" placeholder="Enter your phone number" required>
+
+        <label>Province</label>
+        <input type="text" name="province" placeholder="Enter your province" required>
+
+        <label>Detailed Address</label>
+        <textarea name="address" placeholder="Enter your detailed address" required></textarea>
+
+        <label>Payment Method</label>
+
+        <select name="paymentMethod" id="payment-method" required>
+            <option value="">Choose Payment Method</option>
+            <option value="CashOnDelivery">Cash on Delivery</option>
+            <option value="ElectronicTransfer">Syriatel Cash</option>
+            <option value="ElectronicTransfer">MTN Cash</option>
+            <option value="ElectronicTransfer">Sham Cash</option>
+            <option value="ElectronicTransfer">Bank Transfer</option>
+        </select>
+        <label>Payment Reference</label>
+        <input type="text"
+               name="paymentReference"
+               id="payment-reference"
+               placeholder="Enter transfer reference number">
+        <button type="submit" class="confirm-button">
+            Confirm Order
+        </button>
+    </form>
+<script src="js/checkout.js"></script>
+</body>
+</html>

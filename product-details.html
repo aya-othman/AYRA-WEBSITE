@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amber Dream | AYRA</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">AYRA</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="perfumes.html">Perfumes</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="cart">
+            Cart (<span id="cart-count">0</span>)
+        </div>
+    </header>
+
+    <main class="product-details">
+
+        <img src="assets/images/amber-dream.jpg" alt="Amber Dream">
+
+        <div class="details-text">
+
+            <h1>Amber Dream</h1>
+
+            <p>A warm and elegant fragrance with rich amber notes.</p>
+
+            <div class="perfume-info">
+
+                <p><strong>Fragrance Family:</strong> Oriental</p>
+                <p><strong>Scent:</strong> Warm, Sweet and Elegant</p>
+                <p><strong>Longevity:</strong> Long Lasting</p>
+                <p><strong>Projection:</strong> Moderate</p>
+                <p><strong>Available Sizes:</strong> 30ml - 50ml - 100ml</p>
+
+            </div>
+
+            <div class="composition">
+
+                <h3>Perfume Composition</h3>
+
+                <div class="ingredient">
+                    <div class="ingredient-label">
+                        <span>Amber</span>
+                        <span>35%</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar-fill" style="width: 35%;"></div>
+                    </div>
+                </div>
+
+                <div class="ingredient">
+                    <div class="ingredient-label">
+                        <span>Vanilla</span>
+                        <span>25%</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar-fill" style="width: 25%;"></div>
+                    </div>
+                </div>
+
+                <div class="ingredient">
+                    <div class="ingredient-label">
+                        <span>Warm Woods</span>
+                        <span>20%</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar-fill" style="width: 20%;"></div>
+                    </div>
+                </div>
+
+                <div class="ingredient">
+                    <div class="ingredient-label">
+                        <span>Musk</span>
+                        <span>10%</span>
+                    </div>
+                    <div class="bar">
+                        <div class="bar-fill" style="width: 10%;"></div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="size-selection">
+
+                <h3>Choose Your Size</h3>
+
+                <select id="perfume-size">
+                    <option value="30">30 ml</option>
+                    <option value="45" selected>50 ml</option>
+                    <option value="80">100 ml</option>
+                </select>
+
+                <h2 id="perfume-price">$45.00</h2>
+
+                <button id="add-to-cart">Add to Cart</button>
+
+            </div>
+        </div>
+
+    </main>
+    <script src="js/product-details.js"></script>
+</body>
+</html>

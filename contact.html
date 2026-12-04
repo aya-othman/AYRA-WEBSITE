@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | AYRA</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">AYRA</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="perfumes.html">Perfumes</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html" class="login-link">Login</a>
+        </nav>
+    </header>
+
+    <!-- Contact Section -->
+    <main class="contact-page">
+
+        <div class="contact-text">
+
+            <h1>Contact Us | تواصل معنا</h1>
+
+            <p>
+                We'd love to hear from you!
+                If you have any questions or need assistance,
+                feel free to contact us.
+            </p>
+
+            <p dir="rtl">
+                يسعدنا التواصل معكم!
+                إذا كان لديكم أي استفسار أو تحتاجون إلى المساعدة،
+                لا تترددوا في مراسلتنا.
+            </p>
+
+            <h2>Send Us a Message | أرسل لنا رسالة</h2>
+
+            <form id="contact-form">
+
+                <label for="contact-name">Full Name | الاسم الكامل</label>
+                <input type="text" id="contact-name" required
+                       placeholder="Enter your name">
+
+                <label for="contact-email">Email | البريد الإلكتروني</label>
+                <input type="email" id="contact-email" required
+                       placeholder="Enter your email">
+
+                <label for="contact-message">Message | رسالتك</label>
+                <textarea id="contact-message" required
+                          placeholder="Write your message"></textarea>
+
+                <button type="submit">Send Message | إرسال الرسالة</button>
+
+            </form>
+
+        </div>
+
+    </main>
+    <script src="js/contact.js"></script>
+</body>
+
+</html>
