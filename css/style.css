@@ -3776,7 +3776,7 @@ nav a.login-link {
     transition: all 0.3s ease;
 }
 
-    /* ⁄‰œ „—Ê— «·„ƒ‘— √Ê «·÷€ÿ */
+    /* √ö√§√è √£√ë√¶√ë √á√°√£√Ñ√î√ë √É√¶ √á√°√ñ√õ√ò */
     #approve-expert-blend-btn:hover,
     #approve-expert-blend-btn:active {
         background: #d6b568;
@@ -3784,7 +3784,7 @@ nav a.login-link {
         border-color: #641c32;
     }
 
-    /* »⁄œ «·„Ê«›ﬁ… */
+    /* √à√ö√è √á√°√£√¶√á√ù√û√â */
     #approve-expert-blend-btn:disabled {
         opacity: 0.6;
         cursor: not-allowed;
@@ -3837,3 +3837,46 @@ nav a.login-link {
         background-color: #fffaf5;
         color: #6b1830;
     }
+/* Mobile Navigation */
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        padding: 15px 12px;
+        gap: 15px;
+        background-color: #F8F1E7;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .logo {
+        font-size: 32px;
+        letter-spacing: 5px;
+    }
+
+    header nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        width: 100%;
+        text-align: center;
+    }
+
+    header nav a {
+        font-size: 14px;
+        padding: 10px 5px;
+        background-color: #F1E6D8;
+        border: 1px solid #D4AF62;
+        border-radius: 6px;
+        color: #800020;
+    }
+
+    header nav a:hover {
+        background-color: #800020;
+        color: #D4AF62;
+    }
+
+    header nav .login-link {
+        font-weight: bold;
+    }
+}
