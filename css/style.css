@@ -3880,5 +3880,35 @@ header nav .login-link {
     align-self: center;
     margin-top: 0;
 }
-   
+img[src="assets/images/ayra-hero.jpeg"] {
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+    display: block;
 }
+ .collection {
+    padding: 25px 15px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    width: 100%;
+}
+
+.product-card {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding: 15px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+}   
+
