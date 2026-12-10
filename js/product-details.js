@@ -140,47 +140,24 @@ const perfumePrice = document.getElementById("perfume-price");
 const addToCartButton = document.getElementById("add-to-cart");
 
 let apiPerfume = null;
+// Load perfume sizes from local data
+function loadPerfumeSizes() {
+    const perfume = perfumes[selectedPerfume];
 
-// Load perfume data from the backend
-async function loadPerfumeSizes() {
-    try {
-        const response = await fetch(
-            `https://localhost:7286/api/perfumes/slug/${selectedPerfume}`
-        );
+    if (!perfume) return;
 
-        if (!response.ok) {
-            alert("Could not load perfume sizes.");
-            return;
-        }
+    sizeSelect.innerHTML = "";
 
-        apiPerfume = await response.json();
+    [30, 50, 100].forEach(function (size) {
+        const option = document.createElement("option");
+        option.value = size;
+        option.textContent = size + " ml";
+        sizeSelect.appendChild(option);
+    });
 
-        sizeSelect.innerHTML = "";
-
-        apiPerfume.sizes.forEach(function (size) {
-            const option = document.createElement("option");
-
-            option.value = size.id;
-            option.textContent = size.milliliters + " ml";
-
-            sizeSelect.appendChild(option);
-        });
-
-        const defaultSize = apiPerfume.sizes.find(
-            size => size.milliliters === 50
-        ) || apiPerfume.sizes[0];
-
-        if (defaultSize) {
-            sizeSelect.value = String(defaultSize.id);
-            updatePrice();
-        }
-
-    } catch (error) {
-        console.error(error);
-        alert("Cannot connect to the server.");
-    }
+    sizeSelect.value = "50";
+    updatePrice();
 }
-
 // Update displayed price
 function updatePrice() {
     const perfume = perfumes[selectedPerfume];
