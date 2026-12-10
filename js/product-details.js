@@ -183,18 +183,20 @@ async function loadPerfumeSizes() {
 
 // Update displayed price
 function updatePrice() {
-    if (!apiPerfume) return;
+    const perfume = perfumes[selectedPerfume];
 
-    const selectedSize = apiPerfume.sizes.find(
-        size => size.id === Number(sizeSelect.value)
-    );
+    if (!perfume) return;
 
-    if (selectedSize) {
-        perfumePrice.textContent = "$" + selectedSize.price.toFixed(2);
+    const selectedOption = sizeSelect.options[sizeSelect.selectedIndex];
+    if (!selectedOption) return;
+
+    const selectedSize = parseInt(selectedOption.textContent);
+    const price = perfume.prices[selectedSize];
+
+    if (price !== undefined) {
+        perfumePrice.textContent = "$" + price.toFixed(2);
     }
 }
-
-sizeSelect.addEventListener("change", updatePrice);
 
 // Load sizes when the page opens
 loadPerfumeSizes();
